@@ -1,0 +1,2 @@
+question_id,question,topic,expected_answer,official_source,source_access_date,reviewer_1,reviewer_2
+Q001,"Replace with a programming or software-documentation question","python","Replace with the verified answer","https://docs.python.org/","2026-12-01","",""

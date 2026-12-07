@@ -1,0 +1,5 @@
+question_id,model,condition,response,correctness,completeness,unsupported_claims,grounding,uncertainty,reviewer,notes
+Q001,Model A,standard,"Paste the model response here",,"","","","","",""
+Q001,Model A,documentation_grounded,"Paste the model response here",,"","","","","",""
+Q001,Model B,standard,"Paste the model response here",,"","","","","",""
+Q001,Model B,documentation_grounded,"Paste the model response here",,"","","","","",""
