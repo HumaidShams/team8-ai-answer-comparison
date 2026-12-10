@@ -1,2 +1,4 @@
 question_id,question,topic,expected_answer,official_source,source_access_date,reviewer_1,reviewer_2
-Q001,"Replace with a programming or software-documentation question","python","Replace with the verified answer","https://docs.python.org/","2026-12-01","",""
+Q001,"Given colors = ['red', 'blue']; what is list(enumerate(colors, start=1))?","python enumeration","[(1, 'red'), (2, 'blue')]","https://docs.python.org/3/library/functions.html#enumerate","2026-12-08","Nikita Shanker","Mebrahtu Asfaha"
+Q002,"What does {'a': 1, 'b': 2} | {'b': 20, 'c': 30} return in Python 3.9 or newer?","python dictionary union","{'a': 1, 'b': 20, 'c': 30}","https://docs.python.org/3/library/stdtypes.html#mapping-types-dict","2026-12-08","Nikita Shanker","Mebrahtu Asfaha"
+Q003,"What does a list slice with a negative step do in values[::-1]?","python slicing","It returns a new list containing the elements of values in reverse order, without modifying values.","https://docs.python.org/3/library/stdtypes.html#common-sequence-operations","2026-12-08","Nikita Shanker","Mebrahtu Asfaha"
